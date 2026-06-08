@@ -4,9 +4,6 @@ A product/project manager who, after years of writing specs, started shipping th
 
 ### What I'm building
 
-**Fitu-Fitu** &nbsp; ![Live](https://img.shields.io/badge/-live-2ea043)
-Website for a dietitian's practice. → [fitu-fitu.pl](https://fitu-fitu.pl)
-
 **WingsPass** &nbsp; ![In progress](https://img.shields.io/badge/-in%20progress-bb8009)
 Study & exam-prep app for aviation licences (PPL, SPL, BPL and more). Currently a closed beta at [wingspass.pl](https://wingspass.pl) 
 want to help test it? → skycommonsapps@gmail.com
